@@ -1,0 +1,16 @@
+# Twelve-round characteristic of Liu, Li, Jiao, Wang (IEEE TIT 2021), Table 9, as transcribed.
+# One line per state, bytes DeltaX7 .. DeltaX0 in hex (same order as trailcheck.check).
+# trailcheck: per-round weights [3, 8, 4, 1, 5, 3, 2, 3, 8, 5, 6, 5], total 53
+0 0 81 e2 b0 0 c0 3
+0 0 e2 b0 0 e8 3 0
+0 0 b0 2 e8 7 0 0
+0 0 2 79 7 0 0 0
+0 0 79 7 0 0 0 0
+0 0 7 0 0 0 0 0
+0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 82
+0 0 0 0 0 9c 82 1
+0 0 0 3 9c 7a 1 0
+0 e8 3 bc 7a 1 0 0
+e8 0 bc f8 1 0 0 2
+0 b6 f8 1 0 90 2 e8

@@ -1,0 +1,6 @@
+== check_counter ==
+host ryzen python 3.14.4 started 2026-12-09 05:36:20
+hight_diff.py sha256 919d890c4eb0641378e0e11605a08c7036587921ee8969dc3e7e6aed333f3c6f /home/otoi/exp_runs/hight-encoding-check-20261209/src/hight_diff.py
+(i) single counter n=1..12, k=0..n+1: configs=102 assignments checked=106494 failures=0
+(ii) windows: configs=600 assignments checked=713184 failures=0
+RESULT counter: total failures = 0  runtime 2.7s

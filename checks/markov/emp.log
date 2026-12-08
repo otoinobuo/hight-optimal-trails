@@ -1,0 +1,48 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /private/tmp/claude-501/s/764978442575/scratchpad/venv, got /private/tmp/claude-501/s/764978442575/scratchpad/an/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /private/tmp/claude-501/s/764978442575/scratchpad/venv, got /private/tmp/claude-501/s/764978442575/scratchpad/an/../venv
+counterexample: model weight 10 [6, 4]; hits 65757/16777216 = 2^-8.00
+k45_c_01_09 weight 45
+   rounds 1-2: model w=9 hits=32575 expected=32768 z=-1.1 log2(ratio)=-0.01
+   rounds 2-3: model w=10 hits=16415 expected=16384 z=0.2 log2(ratio)=0.0
+   rounds 3-4: model w=5 hits=524293 expected=524288 z=0.0 log2(ratio)=0.0
+   rounds 4-5: model w=3 hits=2097568 expected=2097152 z=0.3 log2(ratio)=0.0
+   rounds 5-6: model w=3 hits=2097370 expected=2097152 z=0.2 log2(ratio)=0.0
+   rounds 6-7: model w=7 hits=131012 expected=131072 z=-0.2 log2(ratio)=-0.0
+   rounds 7-8: model w=13 hits=1952 expected=2048 z=-2.1 log2(ratio)=-0.07
+   rounds 8-9: model w=12 hits=4028 expected=4096 z=-1.1 log2(ratio)=-0.02
+   rounds 9-10: model w=10 hits=16457 expected=16384 z=0.6 log2(ratio)=0.01
+   rounds 10-11: model w=12 hits=4126 expected=4096 z=0.5 log2(ratio)=0.01
+k45_c_01_10 weight 45
+   rounds 1-2: model w=10 hits=16301 expected=16384 z=-0.6 log2(ratio)=-0.01
+   rounds 2-3: model w=10 hits=16294 expected=16384 z=-0.7 log2(ratio)=-0.01
+   rounds 3-4: model w=6 hits=262017 expected=262144 z=-0.2 log2(ratio)=-0.0
+   rounds 4-5: model w=5 hits=525169 expected=524288 z=1.2 log2(ratio)=0.0
+   rounds 5-6: model w=4 hits=1047776 expected=1048576 z=-0.8 log2(ratio)=-0.0
+   rounds 6-7: model w=5 hits=523508 expected=524288 z=-1.1 log2(ratio)=-0.0
+   rounds 7-8: model w=11 hits=8227 expected=8192 z=0.4 log2(ratio)=0.01
+   rounds 8-9: model w=11 hits=8127 expected=8192 z=-0.7 log2(ratio)=-0.01
+   rounds 9-10: model w=12 hits=4085 expected=4096 z=-0.2 log2(ratio)=-0.0
+   rounds 10-11: model w=13 hits=1971 expected=2048 z=-1.7 log2(ratio)=-0.06
+k45_c_03_09 weight 45
+   rounds 1-2: model w=9 hits=32668 expected=32768 z=-0.6 log2(ratio)=-0.0
+   rounds 2-3: model w=8 hits=65374 expected=65536 z=-0.6 log2(ratio)=-0.0
+   rounds 3-4: model w=6 hits=262310 expected=262144 z=0.3 log2(ratio)=0.0
+   rounds 4-5: model w=5 hits=523621 expected=524288 z=-0.9 log2(ratio)=-0.0
+   rounds 5-6: model w=3 hits=2099192 expected=2097152 z=1.4 log2(ratio)=0.0
+   rounds 6-7: model w=5 hits=524025 expected=524288 z=-0.4 log2(ratio)=-0.0
+   rounds 7-8: model w=11 hits=8060 expected=8192 z=-1.5 log2(ratio)=-0.02
+   rounds 8-9: model w=13 hits=2047 expected=2048 z=-0.0 log2(ratio)=-0.0
+   rounds 9-10: model w=11 hits=8295 expected=8192 z=1.1 log2(ratio)=0.02
+   rounds 10-11: model w=11 hits=8103 expected=8192 z=-1.0 log2(ratio)=-0.02
+Liu12 weight 53
+   rounds 1-2: model w=11 hits=8253 expected=8192 z=0.7 log2(ratio)=0.01
+   rounds 2-3: model w=12 hits=4100 expected=4096 z=0.1 log2(ratio)=0.0
+   rounds 3-4: model w=5 hits=524235 expected=524288 z=-0.1 log2(ratio)=-0.0
+   rounds 4-5: model w=6 hits=261919 expected=262144 z=-0.4 log2(ratio)=-0.0
+   rounds 5-6: model w=8 hits=65378 expected=65536 z=-0.6 log2(ratio)=-0.0
+   rounds 6-7: model w=5 hits=525047 expected=524288 z=1.0 log2(ratio)=0.0
+   rounds 7-8: model w=5 hits=523086 expected=524288 z=-1.7 log2(ratio)=-0.0
+   rounds 8-9: model w=11 hits=8247 expected=8192 z=0.6 log2(ratio)=0.01
+   rounds 9-10: model w=13 hits=2068 expected=2048 z=0.4 log2(ratio)=0.01
+   rounds 10-11: model w=11 hits=8255 expected=8192 z=0.7 log2(ratio)=0.01
+   rounds 11-12: model w=11 hits=8321 expected=8192 z=1.4 log2(ratio)=0.02

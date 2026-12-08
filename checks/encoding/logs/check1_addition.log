@@ -1,0 +1,17 @@
+== check1_addition ==
+host ryzen python 3.14.4 started 2026-12-09 05:34:38
+hight_diff.py sha256 919d890c4eb0641378e0e11605a08c7036587921ee8969dc3e7e6aed333f3c6f /home/otoi/exp_runs/hight-encoding-check-20261209/src/hight_diff.py
+(a) brute-force table over all 2^16 (a,b) x 2^16 (x,y) done in 5s
+(b) LM vs brute force, all 2^24 triples: possible=3294172 impossible=13483044; possibility mismatches=0; (count != 2^(16-w)) mismatches=0
+(c) trailcheck.lm vs LM/brute on all 2^24 triples: mismatches=0 (6s)
+(d) var+var clauses: 88 clauses, 7 weight vars, vars=31
+(d) clauses vs LM: SAT-iff-possible mismatches=0; min-weight!=LM-weight mismatches=0
+(d) clauses vs brute force: SAT-iff-count>0 mismatches=0; count!=2^(16-minweight) mismatches=0  (1s)
+(d) weight histogram over possible triples (w:count): {0: 4, 1: 168, 2: 3024, 3: 30240, 4: 181440, 5: 653184, 6: 1306368, 7: 1119744}
+(e) var+key clauses: 30 clauses, vars=23
+(e) var+key vs LM: possibility mismatches=0, weight mismatches=0; vs brute force (b=0): 0, 0; possible pairs=9232
+(f) var+var: all clauses touch bit positions within a window of width <= 1 (i-1,i); distinct (lo,hi) spans=[(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3), (3, 3), (3, 4), (4, 4), (4, 5), (5, 5), (5, 6), (6, 6), (6, 7)]; weight-clause violations of 'w_i with bit i only'=0; each w_i occurs only positively and alone: ok (asserted above)
+(f) var+key: all clauses touch bit positions within a window of width <= 1 (i-1,i); distinct (lo,hi) spans=[(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3), (3, 3), (3, 4), (4, 4), (4, 5), (5, 5), (5, 6), (6, 6), (6, 7)]; weight-clause violations of 'w_i with bit i only'=0; each w_i occurs only positively and alone: ok (asserted above)
+(g) solver (cadical195) on actual var+var clauses, 200000 random triples (119702 possible): failures=0 (3s)
+(g) solver on actual var+key clauses, all 65536 pairs: failures=0 (0s)
+RESULT check1: total failures = 0  {'b': 0, 'c': 0, 'd': 0, 'e': 0, 'f_var+var': 0, 'f_var+key': 0, 'g': 0}  runtime 15s

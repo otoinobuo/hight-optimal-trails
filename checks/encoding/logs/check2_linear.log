@@ -1,0 +1,11 @@
+== check2_linear ==
+host ryzen python 3.14.4 started 2026-12-09 05:34:54
+hight_diff.py sha256 919d890c4eb0641378e0e11605a08c7036587921ee8969dc3e7e6aed333f3c6f /home/otoi/exp_runs/hight-encoding-check-20261209/src/hight_diff.py
+F0R = (1, 2, 7)  F1R = (3, 4, 6)
+(a) rotation tuples vs hight.F0/F1 on 256 inputs: mismatches=0
+(b) Model.lin F0: output != hight.F0 on 0/256 inputs; non-unique outputs=0
+(c) F0(a)^F0(b) == Model.lin(a^b) for all 65536 pairs: mismatches=0
+(b) Model.lin F1: output != hight.F1 on 0/256 inputs; non-unique outputs=0
+(c) F1(a)^F1(b) == Model.lin(a^b) for all 65536 pairs: mismatches=0
+(d) Model(1) wiring: lin output for difference d on X0/X2/X4/X6 vs F1/F0/F1/F0(d), 255 d each: mismatches=0
+RESULT check2: total failures = 0  runtime 0.1s

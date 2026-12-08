@@ -1,0 +1,10 @@
+== check_mutation ==
+host ryzen python 3.14.4 started 2026-12-09 05:31:20
+hight_diff.py sha256 919d890c4eb0641378e0e11605a08c7036587921ee8969dc3e7e6aed333f3c6f /home/otoi/exp_runs/hight-encoding-check-20261209/src/hight_diff.py
+var+key: delete: 28/30 clause mutants detected by the exhaustive evaluation; undetected clause indices [16, 17]
+var+key: negate-lit: 30/30 clause mutants detected by the exhaustive evaluation; undetected clause indices []
+var+var: delete: 82/88 clause mutants detected by the exhaustive evaluation; undetected clause indices [8, 9, 10, 11, 61, 63]
+var+var: negate-lit: 88/88 clause mutants detected by the exhaustive evaluation; undetected clause indices []
+counter (n=6,k=3): 21/74 single-clause deletions detected by exhaustive 2^6 check
+counter+windows (3 groups of 3, bounds 0,1,2, k=6): 39/178 single-clause deletions detected by exhaustive 2^9 check
+RESULT check_mutation: baseline passes; runtime 187s (informational, no pass/fail beyond baseline)

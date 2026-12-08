@@ -1,0 +1,21 @@
+== check4_published ==
+host ryzen python 3.14.4 started 2026-12-09 05:36:19
+hight_diff.py sha256 919d890c4eb0641378e0e11605a08c7036587921ee8969dc3e7e6aed333f3c6f /home/otoi/exp_runs/hight-encoding-check-20261209/src/hight_diff.py
+--- bounds = [0, 0, 0, 3, 8, 11, 15, 19, 26, 30, 38, 45]  [campaign BOUNDS]
+k45_c_01_09: R=11 trailcheck weight 45 per-round [1, 8, 2, 3, 0, 3, 4, 9, 3, 7, 5] | model k=45: SAT; k=44: UNSAT | clauses(k=44)=58593 vars=14123 -> PASS
+k45_c_01_10: R=11 trailcheck weight 45 per-round [1, 9, 1, 5, 0, 4, 1, 10, 1, 11, 2] | model k=45: SAT; k=44: UNSAT | clauses(k=44)=58593 vars=14123 -> PASS
+k45_c_03_09: R=11 trailcheck weight 45 per-round [3, 6, 2, 4, 1, 2, 3, 8, 5, 6, 5] | model k=45: SAT; k=44: UNSAT | clauses(k=44)=58593 vars=14123 -> PASS
+ub11_k47: R=11 trailcheck weight 46 per-round [6, 10, 1, 8, 2, 3, 0, 4, 2, 8, 2] | model k=46: SAT; k=45: UNSAT | clauses(k=45)=59644 vars=14386 -> PASS
+Liu12: R=12 trailcheck weight 53 per-round [3, 8, 4, 1, 5, 3, 2, 3, 8, 5, 6, 5] | model k=53: SAT; k=52: UNSAT | clauses(k=52)=73783 vars=17791 -> PASS
+--- bounds = [0, 0, 3, 8, 11, 15, 19, 26, 30, 38, 45]  [task-literal list (shifted)]
+k45_c_01_09: R=11 trailcheck weight 45 per-round [1, 8, 2, 3, 0, 3, 4, 9, 3, 7, 5] | model k=45: UNSAT; k=44: UNSAT | clauses(k=44)=57600 vars=14123 -> FAIL
+    (informational) task-literal bounds list cuts / mis-handles k45_c_01_09
+k45_c_01_10: R=11 trailcheck weight 45 per-round [1, 9, 1, 5, 0, 4, 1, 10, 1, 11, 2] | model k=45: UNSAT; k=44: UNSAT | clauses(k=44)=57600 vars=14123 -> FAIL
+    (informational) task-literal bounds list cuts / mis-handles k45_c_01_10
+k45_c_03_09: R=11 trailcheck weight 45 per-round [3, 6, 2, 4, 1, 2, 3, 8, 5, 6, 5] | model k=45: UNSAT; k=44: UNSAT | clauses(k=44)=57600 vars=14123 -> FAIL
+    (informational) task-literal bounds list cuts / mis-handles k45_c_03_09
+ub11_k47: R=11 trailcheck weight 46 per-round [6, 10, 1, 8, 2, 3, 0, 4, 2, 8, 2] | model k=46: UNSAT; k=45: UNSAT | clauses(k=45)=60034 vars=14386 -> FAIL
+    (informational) task-literal bounds list cuts / mis-handles ub11_k47
+Liu12: R=12 trailcheck weight 53 per-round [3, 8, 4, 1, 5, 3, 2, 3, 8, 5, 6, 5] | model k=53: UNSAT; k=52: UNSAT | clauses(k=52)=74196 vars=17791 -> FAIL
+    (informational) task-literal bounds list cuts / mis-handles Liu12
+RESULT check4a: failures (campaign bounds) = 0  runtime 1s

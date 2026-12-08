@@ -1,0 +1,19 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /private/tmp/claude-501/s/764978442575/scratchpad/venv, got /private/tmp/claude-501/s/764978442575/scratchpad/an/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /private/tmp/claude-501/s/764978442575/scratchpad/venv, got /private/tmp/claude-501/s/764978442575/scratchpad/an/../venv
+var+key clauses 30 literal mutants 88 undetected 0
+var+var clauses 88 literal mutants 432 undetected 14
+   clause 8 ['-A0', '-B0', '-C0', 'A1', 'B1', 'C1'] negated literal index 3
+   clause 8 ['-A0', '-B0', '-C0', 'A1', 'B1', 'C1'] negated literal index 4
+   clause 8 ['-A0', '-B0', '-C0', 'A1', 'B1', 'C1'] negated literal index 5
+   clause 9 ['-A0', '-B0', '-C0', 'A1', '-B1', '-C1'] negated literal index 3
+   clause 9 ['-A0', '-B0', '-C0', 'A1', '-B1', '-C1'] negated literal index 4
+   clause 9 ['-A0', '-B0', '-C0', 'A1', '-B1', '-C1'] negated literal index 5
+   clause 10 ['-A0', '-B0', '-C0', '-A1', 'B1', '-C1'] negated literal index 3
+   clause 10 ['-A0', '-B0', '-C0', '-A1', 'B1', '-C1'] negated literal index 4
+   clause 10 ['-A0', '-B0', '-C0', '-A1', 'B1', '-C1'] negated literal index 5
+   clause 11 ['-A0', '-B0', '-C0', '-A1', '-B1', 'C1'] negated literal index 3
+   clause 11 ['-A0', '-B0', '-C0', '-A1', '-B1', 'C1'] negated literal index 4
+   clause 11 ['-A0', '-B0', '-C0', '-A1', '-B1', 'C1'] negated literal index 5
+   clause 61 ['A0', '-B0', 'wt_0'] negated literal index 0
+   clause 63 ['A0', '-C0', 'wt_0'] negated literal index 0
+time 52
