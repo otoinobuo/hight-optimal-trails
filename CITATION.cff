@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the preprint below."
+title: "Optimal differential characteristics of HIGHT up to twelve rounds: scripts, records, coverage and encoding checks"
+type: software
+authors:
+  - family-names: Otoi
+    given-names: Nobuo
+    affiliation: "ba-cybersecurity.com, Tokyo, Japan"
+    orcid: "https://orcid.org/0009-0001-1445-3612"
+repository-code: "https://github.com/otoinobuo/hight-optimal-trails"
+url: "https://ba-cybersecurity.com/research/hight-optimal-trails/"
+doi: 10.5281/zenodo.25200187
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25200187
+    description: "Version 2 (preprint, artifact and proofs for three to ten rounds)"
+  - type: doi
+    value: 10.5281/zenodo.24987291
+    description: "All versions (resolves to the latest)"
+license: CC-BY-4.0
+version: v2
+date-released: 2026-12-14
+preferred-citation:
+  type: article
+  title: "Optimal differential characteristics of the block cipher HIGHT up to twelve rounds"
+  authors:
+    - family-names: Otoi
+      given-names: Nobuo
+      affiliation: "ba-cybersecurity.com, Tokyo, Japan"
+      orcid: "https://orcid.org/0009-0001-1445-3612"
+  status: preprint
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25200187
+  year: 2026
+  month: 12
+  url: "https://ba-cybersecurity.com/research/hight-optimal-trails/"
+  notes: "Version 2"
