@@ -1,7 +1,7 @@
 # Optimal differential characteristics of HIGHT up to twelve rounds
 
 Artifact for the preprint *Optimal differential characteristics of the block cipher HIGHT up to
-twelve rounds* (Nobuo Otoi, ba-cybersecurity.com, version 2, @V2DATEL@; version 1, 9 December 2026).
+twelve rounds* (Nobuo Otoi, ba-cybersecurity.com, version 2, 14 December 2026; version 1, 9 December 2026).
 Summary page: https://ba-cybersecurity.com/research/hight-optimal-trails/ · Preprint, artifact and proofs (latest version): https://doi.org/10.5281/zenodo.24987291
 
 Single-key XOR-differential characteristics of HIGHT-64 in the standard Markov model of modular
