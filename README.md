@@ -2,7 +2,7 @@
 
 Artifact for the preprint *Optimal differential characteristics of the block cipher HIGHT up to
 twelve rounds* (Nobuo Otoi, ba-cybersecurity.com, version 2, @V2DATEL@; version 1, 9 December 2026).
-Summary page: https://ba-cybersecurity.com/research/hight-optimal-trails/ · Preprint and artifact: https://doi.org/10.5281/zenodo.24987292
+Summary page: https://ba-cybersecurity.com/research/hight-optimal-trails/ · Preprint, artifact and proofs (latest version): https://doi.org/10.5281/zenodo.24987291
 
 Single-key XOR-differential characteristics of HIGHT-64 in the standard Markov model of modular
 addition (Lipmaa–Moriai weights), the model of Liu et al. (IEEE TIT 2021) and Xu (2022).
@@ -42,8 +42,9 @@ addition (Lipmaa–Moriai weights), the model of Liu et al. (IEEE TIT 2021) and 
 - `trails/` — characteristics, one state per line or per record, bytes ΔX7..ΔX0 in hex.
 - `proofs/cert3to10/` (version 2) — `results_keep.tsv`, one row per 3–10 round instance: verdict,
   drat-trim result, SHA-256 of the CNF and of the proof, kissat and drat-trim time, whether the
-  proof is byte-identical to the version-1 run (`same_as_1202`: all eight are), SHA-256 of the
-  compressed proof; and the drat-trim logs. The proofs themselves (`*.drat.zst`, 7.5 GiB raw,
+  proof has the same SHA-256 as in the first run of 2 December (`same_as_1202`: all eight do),
+  SHA-256 of the compressed proof; and the drat-trim logs. `proof_MB` and `zst_MB` are `du -m`
+  (rounded up); the times in the preprint's table are those of the first run in `results.tsv`. The proofs themselves (`*.drat.zst`, 7.5 GiB raw,
   2.6 GiB compressed, with `SHA256SUMS`) are in the Zenodo record only. To check one:
   `zstd -dc cert_r10_k37.drat.zst > p.drat && drat-trim cnf/cert/cert_r10_k37.cnf p.drat`.
 
